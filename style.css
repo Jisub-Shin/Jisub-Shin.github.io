@@ -179,6 +179,7 @@ section {
 
 .document-links {
   margin-top: 1.45rem;
+  container-type: inline-size;
 }
 
 .documents-label {
@@ -198,24 +199,24 @@ section {
 .teaching-buttons {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 6px;
 }
 
 .quick-links a {
-  min-height: 40px;
-  padding: 8px 10px;
+  min-height: 36px;
+  padding: 6px 7px;
   border: 1px solid var(--line);
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  font-size: 0.86rem;
+  gap: 5px;
+  font-size: 0.8125rem;
   font-weight: 600;
   white-space: nowrap;
 }
 
 .file-icon {
-  width: 16px;
-  height: 18px;
+  width: 14px;
+  height: 16px;
   flex: 0 0 auto;
   fill: none;
   stroke: currentColor;
@@ -234,6 +235,23 @@ section {
 .quick-links .primary-link:focus-visible {
   background: var(--link-hover);
   text-decoration: none;
+}
+
+@container (width < 710px) {
+  .quick-links a {
+    padding-inline: 5px;
+  }
+
+  .quick-links .file-icon {
+    display: none;
+  }
+}
+
+@container (540px <= width < 600px) {
+  .quick-links a {
+    padding-inline: 4px;
+    font-size: 0.75rem;
+  }
 }
 
 hr {
