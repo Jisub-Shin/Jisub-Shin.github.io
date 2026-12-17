@@ -194,7 +194,8 @@ section {
   padding: 0 0.2em;
 }
 
-.quick-links {
+.quick-links,
+.teaching-buttons {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
